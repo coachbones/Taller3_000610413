@@ -1,0 +1,15 @@
+ 1. hasta ahora no se ha generado ningun error
+2. Durante la actualizacion de la base de datos no se presentaron errores
+Os es el sistema operativo que en este caso el Linux Mint 22.2 x56_64
+Host , es el modelo del computador en este caso HP ProDesk 405 G6
+Kernel , es a version del nuclero del Linux
+Uptime , es el tiempo que lleva encendido
+packages, son los programas instalados 
+shell , es el que interpreta el lenguaje o comandos bash
+resolution , es la que dice la resolucion de pantalla 
+De: es en entorno que en este caso es cinnamon
+WM , gestor de ventanas
+Theme, un tema aplicado a la parte v isual
+terminal , es la qu eestoy usando en este momento
+CPY es la tarjeta grafica
+Memori es la Ram usada y total en el equipo   
